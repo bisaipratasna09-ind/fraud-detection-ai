@@ -1,6 +1,5 @@
 data/
 venv/
-outputs/
 __pycache__/
 .DS_Store
 models/X_train_sm.npy
